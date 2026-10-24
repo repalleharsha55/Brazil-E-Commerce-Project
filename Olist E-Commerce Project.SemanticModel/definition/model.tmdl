@@ -1,0 +1,36 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Customers","Geolocation","Items","Orders Dataset","Product Category","Products Dataset","Order Payments","Order Reviews","Sellers Dataset"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Customers
+ref table Geolocation
+ref table Items
+ref table DateTableTemplate_f2274980-94c2-4e23-b838-ecba1b3859ff
+ref table LocalDateTable_307973f9-8dcf-431b-a22f-1996afe0a0cf
+ref table 'Orders Dataset'
+ref table LocalDateTable_2138198a-7f74-4465-9804-b1130b8b172b
+ref table LocalDateTable_7e569663-b924-4185-b072-3c5e3dbf6037
+ref table LocalDateTable_e5143549-6552-493e-99ec-2fcbfd231fad
+ref table LocalDateTable_f20433ef-5cb1-4e94-adf0-2badf9358211
+ref table LocalDateTable_60d5e726-5e99-4cc7-9cb8-920a2ff36061
+ref table 'Product Category'
+ref table 'Products Dataset'
+ref table 'Order Payments'
+ref table 'Order Reviews'
+ref table LocalDateTable_ec1d6834-1ed6-4098-9839-419420bc9e0c
+ref table LocalDateTable_296900b1-c0d1-4030-b210-1eba9cc7eb1d
+ref table 'Sellers Dataset'
+
+ref cultureInfo en-US
+

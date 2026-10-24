@@ -1,0 +1,37 @@
+table 'Product Category'
+	lineageTag: e12b58f8-bc0f-4839-924c-341053410a25
+
+	column product_category_name
+		dataType: string
+		lineageTag: 42f5ee11-595d-4864-bd27-b234521f3b12
+		summarizeBy: none
+		sourceColumn: product_category_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column product_category_name_english
+		dataType: string
+		lineageTag: 502dad2b-beb5-4ae1-94a7-45b05c3cf0a0
+		summarizeBy: none
+		sourceColumn: product_category_name_english
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Product Category' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\jayha\OneDrive\Documents\Olist Brazilian E-Commerce project\Dataset\Dataset\product_category_name_translation.csv"),[Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}}),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Changed Type", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"product_category_name", type text}, {"product_category_name_english", type text}}),
+				    #"Removed Duplicates" = Table.Distinct(#"Changed Type1")
+				in
+				    #"Removed Duplicates"
+
+	changedProperty = Name
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

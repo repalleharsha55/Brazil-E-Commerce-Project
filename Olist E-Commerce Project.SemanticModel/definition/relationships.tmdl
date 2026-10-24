@@ -1,0 +1,99 @@
+relationship 193fa728-8110-4a55-adfc-39ecbade892c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Items.shipping_limit_date
+	toColumn: LocalDateTable_307973f9-8dcf-431b-a22f-1996afe0a0cf.Date
+
+relationship f7cf26c6-66b2-4870-9469-c1bbacf940b8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Orders Dataset'.order_purchase_timestamp
+	toColumn: LocalDateTable_2138198a-7f74-4465-9804-b1130b8b172b.Date
+
+relationship 9f67bae7-ab3a-4391-aa3a-3859b0fc18a9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Orders Dataset'.order_approved_at
+	toColumn: LocalDateTable_7e569663-b924-4185-b072-3c5e3dbf6037.Date
+
+relationship 392a5360-d34c-4c8d-a588-43eeedb7b4e3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Orders Dataset'.order_delivered_carrier_date
+	toColumn: LocalDateTable_e5143549-6552-493e-99ec-2fcbfd231fad.Date
+
+relationship d6f5df98-7c98-4c61-9231-cfbc34ea7931
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Orders Dataset'.order_delivered_customer_date
+	toColumn: LocalDateTable_f20433ef-5cb1-4e94-adf0-2badf9358211.Date
+
+relationship 406ac243-5b4d-4d8e-ba0e-fa3fa77743d9
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Orders Dataset'.order_estimated_delivery_date
+	toColumn: LocalDateTable_60d5e726-5e99-4cc7-9cb8-920a2ff36061.Date
+
+relationship AutoDetected_c4e03795-6e0c-4e6e-a223-5735bc8ead87
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: 'Orders Dataset'.customer_id
+	toColumn: Customers.customer_id
+
+relationship AutoDetected_67f3eae2-b5f2-4263-a5c6-4f2973727e7d
+	crossFilteringBehavior: bothDirections
+	fromColumn: Items.order_id
+	toColumn: 'Orders Dataset'.order_id
+
+relationship AutoDetected_6b1a8176-2547-42e0-bb57-3d52527e4142
+	fromColumn: Items.product_id
+	toColumn: 'Products Dataset'.product_id
+
+relationship AutoDetected_956df9b7-1e1d-43f3-a29f-99c8d86c4137
+	fromColumn: 'Order Payments'.order_id
+	toColumn: 'Orders Dataset'.order_id
+
+relationship fdf9503a-d641-45c6-b920-e84f60ce3880
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Order Reviews'.review_creation_date
+	toColumn: LocalDateTable_ec1d6834-1ed6-4098-9839-419420bc9e0c.Date
+
+relationship 78fda6d7-43e5-44b8-9197-1b66e6dd9464
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'Order Reviews'.review_answer_timestamp
+	toColumn: LocalDateTable_296900b1-c0d1-4030-b210-1eba9cc7eb1d.Date
+
+relationship AutoDetected_3157ede3-028f-473e-8c0d-1e17a6481efb
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'Order Reviews'.order_id
+	toColumn: 'Orders Dataset'.order_id
+
+relationship AutoDetected_22ba0cfe-e2e0-4952-94a5-27eed3169040
+	fromColumn: Items.seller_id
+	toColumn: 'Sellers Dataset'.seller_id
+
+relationship cb3f3fe1-0fd2-3ad5-a77b-b936017d9e15
+	crossFilteringBehavior: bothDirections
+	fromColumn: 'Products Dataset'.product_category_name
+	toColumn: 'Product Category'.product_category_name
+
+relationship 4bc62ba2-a23b-143a-64fc-0033e08bbf53
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: Customers.customer_city
+	toColumn: Geolocation.geolocation_city
+
+relationship bbadcc88-5486-f0ff-f5cd-cb4ca1fc936f
+	isActive: false
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: Customers.customer_state
+	toColumn: Geolocation.geolocation_state
+
+relationship ebf8be49-a7e6-6562-1bf8-386c78e168a7
+	isActive: false
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: Customers.customer_zip_code_prefix
+	toColumn: Geolocation.geolocation_zip_code_prefix
+
+relationship c9c2ff83-b26f-581e-bafe-1fcdd0234fa5
+	crossFilteringBehavior: bothDirections
+	toCardinality: many
+	fromColumn: 'Order Reviews'.order_id
+	toColumn: 'Order Payments'.order_id
+

@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU09",
+      "reportVersionAtImport": {
+        "visual": "2.13.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "Custom6356712738639798.json",
+      "reportVersionAtImport": {
+        "visual": "2.13.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspacePane": [
+      {
+        "properties": {
+          "expanded": {
+            "expr": {
+              "Literal": {
+                "Value": "false"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "publicCustomVisuals": [
+    "ScrollingTextVisual1448795304508"
+  ],
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU09",
+          "path": "BaseThemes/Fluent2-CY26SU09.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "Custom6356712738639798.json",
+          "path": "Custom6356712738639798.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "icons8-about-965630927785891845.png",
+          "path": "icons8-about-965630927785891845.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-brokers-10005374647325327053.png",
+          "path": "icons8-brokers-10005374647325327053.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-customers-5016058008608424046.png",
+          "path": "icons8-customers-5016058008608424046.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-dataset-1008258600248835.png",
+          "path": "icons8-dataset-1008258600248835.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-line-chart-9631302861096146595.png",
+          "path": "icons8-line-chart-9631302861096146595.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-pages-486746192665051235.png",
+          "path": "icons8-pages-486746192665051235.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-profit-growth-648939877307122903.png",
+          "path": "icons8-profit-growth-648939877307122903.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-recommendation-96701021104427323.png",
+          "path": "icons8-recommendation-96701021104427323.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-sales-6415617361660082285.png",
+          "path": "icons8-sales-6415617361660082285.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-store-1005875759176100389.png",
+          "path": "icons8-store-1005875759176100389.png",
+          "type": "Image"
+        },
+        {
+          "name": "icons8-tools-9616081678650948006.png",
+          "path": "icons8-tools-9616081678650948006.png",
+          "type": "Image"
+        },
+        {
+          "name": "images_(1)7174454071150107.png",
+          "path": "images_(1)7174454071150107.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": true,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": true,
+    "queryLimitOption": "None",
+    "customMemoryLimit": "1048576",
+    "customTimeoutLimit": "225"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 0,
+            "y": 108
+          },
+          "nodeIndex": "Customers",
+          "nodeLineageTag": "df0c3082-fdae-406d-a082-8b31878dcb52",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 316,
+            "y": 0
+          },
+          "nodeIndex": "Geolocation",
+          "nodeLineageTag": "3be9e4fe-826d-48a2-9790-bcde78bcf2a9",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 332,
+            "y": 271
+          },
+          "nodeIndex": "Items",
+          "nodeLineageTag": "48f3aea5-7e7a-4c9f-9114-682a5cc44772",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 1045,
+            "y": 260
+          },
+          "nodeIndex": "Products Dataset",
+          "nodeLineageTag": "35ba9991-88a7-48f2-9ef5-a2383e71db7a",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 1360.6666259765625,
+            "y": 300
+          },
+          "nodeIndex": "Sellers Dataset",
+          "nodeLineageTag": "2ac41fa1-ff06-4748-aa6a-28e05a54ff61",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 632,
+            "y": 443
+          },
+          "nodeIndex": "Product Category",
+          "nodeLineageTag": "e12b58f8-bc0f-4839-924c-341053410a25",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 622,
+            "y": 0
+          },
+          "nodeIndex": "Orders Dataset",
+          "nodeLineageTag": "e3c5b482-cf57-4e2f-a266-2709a1228c43",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 962.66668701171875,
+            "y": 0
+          },
+          "nodeIndex": "Order Reviews",
+          "nodeLineageTag": "cde019c0-cf04-435a-ad6a-237d64e15b0f",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1214,
+            "y": 6
+          },
+          "nodeIndex": "Order Payments",
+          "nodeLineageTag": "23deeacd-bdf9-4af5-895e-4c8cb68a6c3b",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 6
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
