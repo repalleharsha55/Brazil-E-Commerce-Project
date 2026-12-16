@@ -60,8 +60,8 @@ The report has two pages:
   </tr>
 </table>
 
-<details>
-<summary><b>📊 Store Analysis KPIs (click to expand)</b></summary>
+#### 📊 Store Analysis KPIs
+
 <br>
 
 | KPI | Value |
@@ -74,36 +74,31 @@ The report has two pages:
 
 > **Why Revenue and Total Sales differ:** the Overview page reports *Revenue* (based on item price), while the Store Analysis page reports *Total Sales* (based on payment value, which also covers freight and instalment charges). They come from different measures, so the figures are not expected to match.
 
-</details>
-
 ---
 
 <a id="dashboard-preview"></a>
 ## 🖼️ Dashboard Preview
 
-<details open>
-<summary><b>🧭 Executive Overview</b></summary>
+#### 🧭 Executive Overview
+
 <br>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/921ae359-978e-469d-b811-2cd17d2384e1" alt="Executive Overview page of the Power BI dashboard showing headline KPIs, insights and recommendations" width="90%" />
 </p>
-</details>
 
-<details open>
-<summary><b>🏪 Olist Store Analysis</b></summary>
+#### 🏪 Olist Store Analysis
+
 <br>
 <p align="center">
   <img src="https://github.com/user-attachments/assets/2e22bb0f-b44d-444d-98fa-a0b934b6fe95" alt="Olist Store Analysis page showing payments, shipping, reviews and monthly sales" width="90%" />
 </p>
-</details>
 
 ---
 
 <a id="charts-and-analysis"></a>
 ## 📈 Charts & Analysis
 
-<details open>
-<summary><b>📅 Monthly Sales (sum of payment value)</b></summary>
+#### 📅 Monthly Sales (sum of payment value)
 
 ![monthly sales](images/monthly-sales.png)
 
@@ -111,46 +106,31 @@ The report has two pages:
 
 > **Read with care:** this view stacks the same calendar month across all years. January to August include both 2017 and 2018, while September to December are almost entirely 2017 (the dataset ends in 2018 and 2016 is sparse). The September drop therefore reflects **data coverage, not a real decline**. A Year × Month view separates the two.
 
-</details>
-
-<details>
-<summary><b>💳 Weekday vs Weekend Payments</b></summary>
+#### 💳 Weekday vs Weekend Payments
 
 ![weekday weekend](images/weekday-weekend.png)
 
 **Takeaway:** weekdays account for **77%** of payment value and weekends for **23%**. Per day, that is roughly 15.4 points per weekday against 11.5 per weekend day, so a weekend day brings in about **three-quarters** of a typical weekday.
 
-</details>
-
-<details>
-<summary><b>⭐ 5-Star Orders by Payment Type</b></summary>
+#### ⭐ 5-Star Orders by Payment Type
 
 ![five star by payment](images/five-star-by-payment.png)
 
 **Takeaway:** credit card leads among top-rated orders with **44K**. This mostly mirrors how customers pay overall, so it shows popularity of the method rather than higher satisfaction.
 
-</details>
-
-<details>
-<summary><b>🚚 Shipping Days vs Review Score</b></summary>
+#### 🚚 Shipping Days vs Review Score
 
 ![shipping vs review](images/shipping-vs-review.png)
 
 **Takeaway:** faster delivery goes hand in hand with better reviews. 1-star orders average **21 days**, 5-star orders only **11 days**, a gap of nearly **10 days**.
 
-</details>
-
-<details>
-<summary><b>📦 Average Shipping Days by Product Category</b></summary>
+#### 📦 Average Shipping Days by Product Category
 
 ![shipping by category](images/shipping-by-category.png)
 
 **Takeaway:** among the categories shown, averages span only **3 days** (10 to 13), so delivery time varies far more between review scores than between these categories.
 
-</details>
-
-<details>
-<summary><b>🏙️ Average Payment vs Price in São Paulo</b></summary>
+#### 🏙️ Average Payment vs Price in São Paulo
 
 | Metric | Value (R$) |
 |--------|-----------:|
@@ -159,8 +139,6 @@ The report has two pages:
 | Difference | **27.43** (about 26% above price) |
 
 **Takeaway:** customers pay noticeably more than the listed price, which likely reflects freight and instalment charges included in the payment value.
-
-</details>
 
 ---
 
@@ -202,8 +180,8 @@ The report has two pages:
 <a id="tech-stack"></a>
 ## 🛠️ Tech Stack
 
-<details>
-<summary><b>Tools & techniques used (click to expand)</b></summary>
+#### Tools & techniques used
+
 <br>
 
 | Tool / Skill | Purpose |
@@ -213,8 +191,6 @@ The report has two pages:
 | ![Power Query](https://img.shields.io/badge/Power%20Query-217346?logo=microsoftexcel&logoColor=white) | Data cleaning and transformation |
 | ![Modeling](https://img.shields.io/badge/Data%20Modeling-6A5ACD) | Star-style relationships across tables |
 | ![Visualization](https://img.shields.io/badge/Data%20Visualization-FF6B35) | Charts, KPI cards, slicers |
-
-</details>
 
 ---
 
@@ -237,8 +213,7 @@ The analysis uses the **Olist Brazilian E-Commerce Public Dataset**, a real, ano
 
 ### 🧩 Data Model
 
-<details open>
-<summary><b>Entity-relationship diagram</b></summary>
+#### Entity-relationship diagram
 
 ```mermaid
 erDiagram
@@ -255,12 +230,10 @@ erDiagram
 
 `ORDERS` is the central fact table. `ORDER_ITEMS` carries the price and freight values, `ORDER_PAYMENTS` carries the payment value and method, and `ORDER_REVIEWS` carries the 1–5 satisfaction score.
 
-</details>
-
 ### 🗃️ Table Catalog
 
-<details>
-<summary><b>Overview of the 9 source tables (click to expand)</b></summary>
+#### Overview of the 9 source tables
+
 <br>
 
 | Table | Grain | Key fields | Used for |
@@ -275,10 +248,8 @@ erDiagram
 | `geolocation` | One row per zip prefix coordinate | `zip_code_prefix`, `lat`, `lng`, `city`, `state` | Mapping and regional analysis |
 | `product_category_name_translation` | One row per category | Portuguese name, English name | Translating category labels |
 
-</details>
+#### 🔑 Key business fields and values
 
-<details>
-<summary><b>🔑 Key business fields and values</b></summary>
 <br>
 
 | Field | Description | Typical values |
@@ -291,12 +262,10 @@ erDiagram
 | `payment_value` | Total amount paid per payment record | R$ |
 | `customer_unique_id` | Identifies a returning customer across orders | Used for the unique-customer count |
 
-</details>
-
 ### 🧹 Data Preparation Workflow
 
-<details>
-<summary><b>From raw CSV to report-ready model (click to expand)</b></summary>
+#### From raw CSV to report-ready model
+
 <br>
 
 ```mermaid
@@ -316,12 +285,10 @@ flowchart LR
 | **Measure** | Create DAX measures for sales, profit, average order value, customer, order and seller counts |
 | **Visualize** | Build KPI cards, slicers and charts for the two report pages |
 
-</details>
-
 ### ⚠️ Data Considerations
 
-<details>
-<summary><b>Notes for interpreting the results (click to expand)</b></summary>
+#### Notes for interpreting the results
+
 <br>
 
 - **Partial coverage at the edges:** the 2016 data is sparse and the dataset ends in 2018, so month-level comparisons across years should be read with care (see the monthly sales chart).
@@ -331,8 +298,6 @@ flowchart LR
 - **Geolocation duplicates:** the `geolocation` table holds many rows per zip prefix, so aggregate it to one row per prefix before relating it to customers or sellers.
 - **No cost data:** Olist does not publish product or operating costs, so *Total Profit* is a derived measure and not a true margin. See its DAX definition in the `.pbix` file.
 - **Currency:** all monetary values are in Brazilian reais (R$).
-
-</details>
 
 ### 📜 License & Attribution
 
@@ -356,8 +321,7 @@ git clone https://github.com/repalleharsha55/<repo-name>.git
 
 If Power BI asks for file locations, point the data source to your local `data` folder (**Transform data → Data source settings**).
 
-<details>
-<summary><b>📁 Project structure</b></summary>
+#### 📁 Project structure
 
 ```text
 .
@@ -368,8 +332,6 @@ If Power BI asks for file locations, point the data source to your local `data` 
 ├── data/                  # Olist CSV files (not committed)
 └── Olist_Dashboard.pbix   # Power BI report
 ```
-
-</details>
 
 ---
 
