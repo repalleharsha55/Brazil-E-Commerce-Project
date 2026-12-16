@@ -1,6 +1,6 @@
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=260&section=header&text=Brazilian%20E-Commerce%20Dashboard&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Olist%20Sales%20%26%20Operations%20Analysis%20%7C%20Power%20BI&descSize=20&descAlignY=58&animation=fadeIn" alt="Brazilian E-Commerce Dashboard banner" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=260&section=header&text=Brazilian%20E-Commerce%20Dashboard&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Olist%20Sales%20and%20Operations%20Analysis%20%7C%20Power%20BI&descSize=20&descAlignY=58&animation=fadeIn" alt="Brazilian E-Commerce Dashboard banner" width="100%"/>
 </p>
 
 <p align="center">
